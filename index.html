@@ -94,11 +94,11 @@
         </ul>
       </div>
       <div class="card">
-        <h3>Team enablement</h3>
-        <p>Hands-on training and playbooks so your team can run, review, and improve AI workflows with confidence — including where human approval stays in the loop.</p>
+        <h3>Operations support</h3>
+        <p>Ongoing support so your team can run, review, and improve automated workflows with confidence — including where human approval stays in the loop.</p>
         <ul>
-          <li>Half-day workshops for owners and operators</li>
-          <li>Prompt and review playbooks for your workflows</li>
+          <li>Day-to-day operations support for owners and operators</li>
+          <li>Review checklists for your workflows</li>
           <li>Guardrails: data handling, approvals, escalation</li>
           <li>Ongoing office hours after launch</li>
         </ul>
@@ -153,7 +153,7 @@
       <div class="step">
         <div class="num">03</div>
         <h3>Roll out</h3>
-        <p>Training, playbooks, and guardrails so the team runs it confidently. We stay on call while it beds in.</p>
+        <p>Handover notes, checklists, and guardrails so the team runs it confidently. We stay on call while it beds in.</p>
       </div>
       <div class="step">
         <div class="num">04</div>
@@ -172,7 +172,7 @@
       </div>
       <div class="card">
         <h3>Pilot build</h3>
-        <p>Fixed-scope, 2–3 weeks. One workflow live in production, measured, with training included.</p>
+        <p>Fixed-scope, 2–3 weeks. One workflow live in production, measured, with handover included.</p>
       </div>
       <div class="card">
         <h3>Ongoing partner</h3>
@@ -224,9 +224,11 @@ document.getElementById('contact-form').addEventListener('submit', async functio
   btn.disabled = true;
   btn.textContent = 'Sending…';
   var data = Object.fromEntries(new FormData(this).entries());
-  data._subject = 'New enquiry from ghys.uk';
+  data.access_key = '1c2840fb-9dfa-4a15-9d9e-3c9e263cd400';
+  data.subject = 'New enquiry from ghys.uk';
+  data.from_name = 'GHYS website';
   try {
-    var res = await fetch('https://formsubmit.co/ajax/ghy@ghys.uk', {
+    var res = await fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(data)
