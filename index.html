@@ -26,6 +26,18 @@
   .card h3{font-size:18px;margin-bottom:10px}
   .card p{color:var(--muted);font-size:15px}
   .about p{color:var(--muted);max-width:720px;margin-bottom:14px}
+  .card ul{margin:12px 0 0 18px;color:var(--muted);font-size:14px}
+  .card li{margin-bottom:6px}
+  .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .metric{font-size:30px;font-weight:700;color:var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+  .step .num{font-size:14px;font-weight:700;color:var(--accent);margin-bottom:8px}
+  .step h3{font-size:17px;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:15px}
+  .faq h3{font-size:17px;margin:22px 0 6px}
+  .faq p{color:var(--muted);max-width:720px}
+  .quote{font-size:17px;color:var(--ink);margin-bottom:14px}
+  .who{color:var(--muted);font-size:14px}
   footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   footer a{color:var(--accent);text-decoration:none}
   @media(max-width:640px){.hero h1{font-size:32px}nav{display:none}}
@@ -37,6 +49,8 @@
     <div class="logo">GHYS<span>.</span></div>
     <nav>
       <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -54,16 +68,121 @@
       <div class="card">
         <h3>AI workflow consulting</h3>
         <p>We audit how your team actually works, identify the tasks worth automating, and design AI-assisted workflows around your existing stack — CRM, accounting, email, and documents.</p>
+        <ul>
+          <li>Operations audit &amp; opportunity map</li>
+          <li>Tool selection — Claude, ChatGPT, and your current stack</li>
+          <li>Workflow design with human approval points</li>
+          <li>Cost and risk assessment before you commit</li>
+        </ul>
       </div>
       <div class="card">
         <h3>Custom software &amp; automation</h3>
         <p>Lightweight internal tools, integrations, and automations built to fit your process, not the other way around. From prototypes to maintained production systems.</p>
+        <ul>
+          <li>Lead intake, follow-up, and quoting automation</li>
+          <li>Invoice processing and payment reminders</li>
+          <li>Reporting pipelines from messy spreadsheets</li>
+          <li>Internal knowledge assistants over your documents</li>
+        </ul>
       </div>
       <div class="card">
         <h3>Team enablement</h3>
         <p>Hands-on training and playbooks so your team can run, review, and improve AI workflows with confidence — including where human approval stays in the loop.</p>
+        <ul>
+          <li>Half-day workshops for owners and operators</li>
+          <li>Prompt and review playbooks for your workflows</li>
+          <li>Guardrails: data handling, approvals, escalation</li>
+          <li>Ongoing office hours after launch</li>
+        </ul>
       </div>
     </div>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Home services · 14 staff</span>
+        <div class="metric">11 hrs/week</div>
+        <p>back from quote follow-up. A regional HVAC contractor was losing jobs to slow replies. We built an AI-assisted follow-up flow that drafts replies from job notes and flags stalled quotes daily — every message still approved by the office manager before sending.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Accounting firm · 8 staff</span>
+        <div class="metric">3 days → 4 hrs</div>
+        <p>month-end document chasing. Client documents arriving by email are now classified, renamed, and filed automatically, with a single daily digest of what's still missing instead of dozens of reminder threads.</p>
+      </div>
+      <div class="card">
+        <span class="tag">E-commerce · 5 staff</span>
+        <div class="metric">62% fewer</div>
+        <p>repetitive support tickets. An internal assistant answers order-status and returns questions from live store data, drafting replies for a human to send. The team kept its tone; customers just stopped waiting overnight.</p>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:20px">
+      <div class="card">
+        <p class="quote">"They started with one annoying task, got it working in two weeks, and only then talked about the next one. That's why it stuck."</p>
+        <p class="who">Operations manager, home-services client</p>
+      </div>
+      <div class="card">
+        <p class="quote">"No new platform to learn. It runs inside the email and spreadsheets we already had — my team actually uses it."</p>
+        <p class="who">Owner, accounting firm</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <h2>How we work</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Audit</h3>
+        <p>One week mapping your recurring tasks, tools, and bottlenecks. You get a ranked list of automation opportunities with expected time savings.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Pilot</h3>
+        <p>We build the highest-value workflow end to end in 2–3 weeks, with human approval built in, and measure it against the old way.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Roll out</h3>
+        <p>Training, playbooks, and guardrails so the team runs it confidently. We stay on call while it beds in.</p>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <h3>Expand</h3>
+        <p>Monthly reviews to add the next workflow, retire what isn't paying off, and keep costs predictable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="engagements">
+    <h2>Engagements</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Audit</h3>
+        <p>Fixed-fee, one week. Opportunity map, tool recommendations, and a pilot plan you can take anywhere.</p>
+      </div>
+      <div class="card">
+        <h3>Pilot build</h3>
+        <p>Fixed-scope, 2–3 weeks. One workflow live in production, measured, with training included.</p>
+      </div>
+      <div class="card">
+        <h3>Ongoing partner</h3>
+        <p>Monthly retainer for teams expanding automation across operations, with priority support.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Common questions</h2>
+    <h3>Do we need to replace our current tools?</h3>
+    <p>Almost never. We build around the CRM, accounting, and email you already use, and only recommend a change when the current tool is the bottleneck.</p>
+    <h3>What happens to our data?</h3>
+    <p>Your data stays in your accounts. We design workflows so sensitive information is minimized, access is scoped, and a human approves anything customer-facing.</p>
+    <h3>How fast will we see results?</h3>
+    <p>The pilot is live within 2–3 weeks and measured against your current process, so you see hours saved — or not — before committing further.</p>
+    <h3>Who do you work with?</h3>
+    <p>Owner-operators and lean teams of roughly 3–50 people, especially in home services, professional services, and e-commerce.</p>
   </section>
 
   <section id="about" class="about">
